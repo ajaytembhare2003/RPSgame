@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+h1 {
+  font-weight: 900;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  display: inline-block;
+  background-color: rgb(250, 255, 150);
+}
+
+body {
+  background-image: url("Images/bg.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+  object-fit: cover;
+  text-align: center;
+}
+
+.icon {
+  border-radius: 50%;
+}
+
+.icon img {
+  height: 150px;
+  width: 150px;
+  border: 5px solid black;
+  border-radius: 50%;
+  cursor: grab;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 7rem;
+}
+
+.icon img:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+#msg {
+  background-color: rgb(199, 193, 204);
+  color: rgb(255, 31, 180);
+  height: 5rem;
+  font-size: 2rem;
+  border: 2px solid red;
+  display: inline;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.msg-container {
+  margin-top: 5rem;
+}
+@media (max-width: 600px) {
+  .icons {
+    flex-direction: column; /* stack icons vertically */
+    gap: 20px;
+  }
+
+  .icon img {
+    width: 80px; /* smaller image size */
+  }
+
+  #msg {
+    font-size: 18px; /* smaller readable text */
+  }
+
+  h1 {
+    font-size: 22px;
+    text-align: center;
+  }
+}
